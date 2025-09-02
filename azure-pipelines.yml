@@ -6,7 +6,7 @@
 trigger:
 - main
 
-pool: nodepool
+pool: ado-admin
 
 steps:
 - task: ArchiveFiles@2
