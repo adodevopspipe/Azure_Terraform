@@ -16,3 +16,13 @@ steps:
     archiveType: 'zip'
     archiveFile: '$(System.DefaultWorkingDirectory)/$(Build.BuildId).zip'
     replaceExistingArchive: true
+
+
+
+- task: AzureWebApp@1
+  inputs:
+    azureSubscription: 'Azure subscription 1(70263782-77a6-4797-b97f-ec3b3fa905e6)'
+    appType: 'webApp'
+    appName: 'adorupesh'
+    package: '$(System.DefaultWorkingDirectory)/*.zip'
+    deploymentMethod: 'auto'
