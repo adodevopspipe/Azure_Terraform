@@ -6,7 +6,7 @@
 trigger:
 - main
 
-pool: ado-admin
+pool: linux-ado-git-hub-runner
 
 steps:
 - task: ArchiveFiles@2
